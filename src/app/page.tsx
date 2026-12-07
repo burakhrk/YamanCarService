@@ -67,12 +67,17 @@ export default function Home() {
       <main className="relative z-10 mx-auto flex w-full max-w-screen-md flex-col gap-12 px-4 py-14 sm:px-5 lg:px-6 lg:py-18 box-border">
         <section className="grid items-start gap-10 lg:grid-cols-[1.05fr_0.95fr]">
           <div className="space-y-6">
-            <p className="text-xs uppercase tracking-[0.35em] text-slate-300">
-              Premium Car Service
-            </p>
             <div className="space-y-3">
-              <h1 className="text-4xl font-extrabold tracking-tight text-transparent bg-gradient-to-r from-white via-slate-200 to-slate-400 bg-clip-text sm:text-5xl">
-                Yaman Car Service
+              <h1>
+                <span className="sr-only">Yaman Premium Car Service</span>
+                <Image
+                  src="/logo-yaman.png"
+                  alt="Yaman Premium Car Service logosu"
+                  width={726}
+                  height={201}
+                  priority
+                  className="h-auto w-full max-w-[340px]"
+                />
               </h1>
               <p className="text-lg text-slate-200 sm:text-xl">
                 <span className="text-white">Alman araçlarda</span> uzman teşhis, bakım ve onarım.
