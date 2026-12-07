@@ -73,7 +73,7 @@ export default function Home() {
                 <Image
                   src="/logo-yaman.png"
                   alt="Yaman Premium Car Service logosu"
-                  width={736}
+                  width={718}
                   height={201}
                   priority
                   className="h-auto w-full max-w-[340px]"
